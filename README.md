@@ -4,7 +4,7 @@
 
 🤖 I build test automation where **people own the scenarios and AI writes the code**. I call it *Test Case Driven Automation*: every test starts as a readable scenario, Claude Code agents read it and propose a plan, a person approves the plan, and only then do the agents write the page objects, services and specs. Agents also review the code and help find out why a test failed.
 
-🏗️ I build test frameworks from scratch and move existing ones to Playwright. At work I test two web applications for an oil and gas industry: UI and API tests, daily runs in GitHub Actions, Automation Portal with run history, test cases and API coverage.
+🏗️ I build test frameworks from scratch and move existing ones to Playwright. At work I test two web applications in the oil and gas industry: UI and API tests, daily runs in GitHub Actions, and an Automation Portal with run history, test cases and API coverage.
 
 📦 In my own time I build **SimpRight**, an open-source family of repos that shows the whole approach on a public demo app:
 
